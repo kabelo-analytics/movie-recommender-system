@@ -119,8 +119,3 @@ Incorporate content-based features (genres, tags)
 Experiment with SVD++ and hybrid approaches
 
 Add model ensembling
-
-Author
-
-Ingelosi
-Data Analyst / Aspiring Data Scientist
