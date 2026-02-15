@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# virtual environments
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# large or local data
+data/
+datasets/
+raw/
+processed/
+
+# local submissions / outputs
+submissions/
+outputs/
+predictions/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# logs
+*.log
